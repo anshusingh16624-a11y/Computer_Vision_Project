@@ -56,4 +56,31 @@ COUNT_LINE_ORIENTATION=vertical COUNT_LINE_X_RATIO=0.5 SPEED_METERS_PER_PIXEL=0.
 - Place your input video at `data/traffic.mp4`.
 - YOLO model files are auto-downloaded on first run if missing.
 - Speed is an estimate and depends on camera angle + `SPEED_METERS_PER_PIXEL`.
+- Large files are not committed: `*.pt` weights, `data/*.mp4`, and `outputs/` (see `.gitignore`).
+
+## Push to GitHub
+
+I cannot log in to your GitHub account from here. After you create an empty repository on GitHub (no README/license if you already have a local commit), run:
+
+```bash
+cd /home/anshu/Computer_Vision_Project
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git branch -M main
+git push -u origin main
+```
+
+If your default branch is `master` instead of `main`:
+
+```bash
+git push -u origin master
+```
+
+Use **SSH** if you prefer:
+
+```bash
+git remote add origin git@github.com:YOUR_USERNAME/YOUR_REPO.git
+git push -u origin main
+```
+
+For HTTPS, GitHub may ask for a **Personal Access Token** instead of your password.
 
